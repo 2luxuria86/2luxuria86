@@ -59,6 +59,18 @@ I'm currently exploring opportunities in software engineering, data science, and
 
 <div align="center">
 
+**GitHub Repository Trust Signals (Microsoft)**  
+![Python](https://img.shields.io/badge/Python-3776AB?flat-square&logo=python&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![GitHub API](https://img.shields.io/badge/GitHub_REST_API-181717?style=flat-square&logo=github&logoColor=white)
+
+Machine learning pipeline evaluating GitHub repository trustworthiness from public metadata and community engagement signals.
+
+[Live Demo](https://losritha24.github.io/github-repo-trust-score/) · [Code](https://github.com/Break-Through-Tech/Microsoft-3A-github-repo-trust-signals)
+
+<br>
+
 **Portfolio Website**  
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
